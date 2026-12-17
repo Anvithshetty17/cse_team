@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team CSE &amp; ZTP @ SonicWall – Meet the Crew</title>
+  <meta name="description" content="Meet the faces behind Team CSE and ZTP at SonicWall.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="cursor-blob" id="cursorBlob" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top"><span class="brand-dot"></span>CSE &amp; ZTP<small class="brand-sub">@ SonicWall</small></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#manager">Manager</a>
+      <a href="#crew">The Crew</a>
+      <a href="#wall">Wall</a>
+      <a href="#spotlight">Spotlight</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top" data-mode="mosaic">
+    <div class="splash s1"></div>
+    <div class="splash s2"></div>
+    <div class="splash s3"></div>
+
+    <div class="mosaic" id="mosaic" aria-hidden="true"></div>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-floaters" id="floaters" aria-hidden="true"></div>
+
+    <div class="hero-text">
+      <p class="eyebrow reveal-hero" style="--d:.1s">hello, we're the</p>
+      <h1 class="title" id="title" aria-label="Team CSE and ZTP">
+        <span class="line" data-text="Team"></span>
+        <span class="line accent" data-text="CSE & ZTP"></span>
+      </h1>
+      <p class="sub reveal-hero" style="--d:1.1s">Twenty-one faces at SonicWall. Two teams, one crew. A little bit of ink, a lot of personality.</p>
+      <div class="hero-cta reveal-hero" style="--d:1.3s">
+        <a class="btn primary" href="#crew">Meet the crew</a>
+        <button class="btn ghost" id="shuffleHero" type="button">Shuffle faces</button>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#marquee" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="marquee" id="marquee" aria-hidden="true">
+    <div class="track" id="trackA"></div>
+    <div class="track reverse" id="trackB"></div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat reveal"><b data-count="21">0</b><span>team members</span></div>
+    <div class="stat reveal" style="--i:1"><b data-count="2">0</b><span>awesome teams</span></div>
+    <div class="stat reveal" style="--i:2"><b data-count="100" data-suffix="%">0</b><span>good vibes</span></div>
+    <div class="stat reveal" style="--i:3"><b data-count="9999" data-suffix="+">0</b><span>cups of chai &amp; coffee</span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-head reveal">
+      <p class="eyebrow">who we are</p>
+      <h2>Proudly part of <em>SonicWall</em></h2>
+      <p class="lede">We're Team CSE &amp; ZTP at SonicWall, a cybersecurity company that helps organizations protect their networks, cloud and remote workers.</p>
+    </div>
+    <div class="about-grid">
+      <article class="about-card reveal" style="--c:var(--orange)">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 6 54 14v16c0 14-9 24-22 28C19 54 10 44 10 30V14z"/><path pathLength="1" d="m22 32 7 7 14-15"/></svg>
+        <h3>Security first</h3>
+        <p>Every day we help customers keep their networks safe, protected and running smoothly.</p>
+      </article>
+      <article class="about-card reveal" style="--c:var(--blue);--i:1">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="24" cy="32" r="16"/><circle pathLength="1" cx="40" cy="32" r="16"/></svg>
+        <h3>Two teams, one crew</h3>
+        <p>CSE and ZTP work side by side. Twenty-one people, one shared goal, plenty of good vibes.</p>
+      </article>
+      <article class="about-card reveal" style="--c:var(--green);--i:2">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M10 52h44"/><path pathLength="1" d="M16 52V36M32 52V24M48 52V12"/><path pathLength="1" d="m14 24 14-12 8 8 16-14"/></svg>
+        <h3>Always learning</h3>
+        <p>Threats keep changing, so we keep sharing what we know and growing together.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- MANAGER -->
+  <section class="manager" id="manager">
+    <div class="mgr-grid">
+      <div class="mgr-photo-wrap reveal">
+        <div class="mgr-rays" aria-hidden="true"></div>
+        <figure class="mgr-photo" id="mgrPhoto">
+          <span class="tape"></span>
+          <img id="mgrImg" alt="">
+          <span class="mgr-stamp">&#9733; Manager</span>
+        </figure>
+      </div>
+      <div class="mgr-text">
+        <p class="eyebrow reveal">our manager</p>
+        <h2 class="mgr-name reveal" id="mgrName" style="--i:1"></h2>
+        <p class="mgr-role reveal" style="--i:2">Manager &middot; Team CSE &amp; ZTP</p>
+        <div class="mgr-facts reveal" style="--i:3">
+          <div><b data-count="20">0</b><span>teammates</span></div>
+          <div><b data-count="2">0</b><span>teams</span></div>
+        </div>
+        <button class="btn primary reveal" id="mgrZoom" type="button" style="--i:4">See the full portrait</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREW GRID -->
+  <section class="crew" id="crew">
+    <div class="section-head reveal">
+      <p class="eyebrow">the crew</p>
+      <h2>The whole <em>crew</em>, together</h2>
+      <p class="lede">Hover to tilt. Click to zoom in. Use the arrow keys once you're in.</p>
+      <button class="btn ghost small" id="shuffle" type="button">Shuffle the crew</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- WALL (horizontal scroll strip / stacked fan) -->
+  <section class="wall" id="wall">
+    <div class="section-head reveal">
+      <p class="eyebrow">the wall</p>
+      <h2>Pinned to the <em>board</em></h2>
+      <p class="lede">Drag the polaroids around. Go on, rearrange us.</p>
+    </div>
+    <div class="board" id="board"></div>
+  </section>
+
+  <!-- SPOTLIGHT -->
+  <section class="spotlight" id="spotlight">
+    <div class="section-head reveal">
+      <p class="eyebrow">in the spotlight</p>
+      <h2>One <em>face</em> at a time</h2>
+    </div>
+    <div class="stage" id="stage">
+      <button class="nav-btn prev" id="spPrev" aria-label="Previous">&lsaquo;</button>
+      <div class="stage-card" id="stageCard">
+        <img id="spImg" alt="">
+        <div class="stage-info">
+          <span class="num" id="spNum">01</span>
+          <h3 id="spName">Team Member</h3>
+          <p id="spRole"></p>
+        </div>
+      </div>
+      <button class="nav-btn next" id="spNext" aria-label="Next">&rsaquo;</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <footer class="footer">
+    <p>Made with <span class="heart">&hearts;</span> for Team CSE &amp; ZTP at SonicWall</p>
+    <div class="footer-style">
+      <span>opening style</span>
+      <div class="mode-toggle" role="group" aria-label="Opening style">
+        <button type="button" data-mode="mosaic" class="on" aria-pressed="true">Mosaic</button>
+        <button type="button" data-mode="polaroids" aria-pressed="false">Polaroids</button>
+      </div>
+    </div>
+    <a href="#top" class="btn ghost small">Back to top &uarr;</a>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="nav-btn prev" id="lbPrev" aria-label="Previous">&lsaquo;</button>
+    <figure>
+      <img id="lbImg" alt="">
+      <figcaption><b id="lbName"></b><span id="lbRole"></span></figcaption>
+    </figure>
+    <button class="nav-btn next" id="lbNext" aria-label="Next">&rsaquo;</button>
+  </div>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
